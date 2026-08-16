@@ -1,0 +1,47 @@
+{
+  "cesp_version": "1.0",
+  "name": "smzinho",
+  "display_name": "Smzinho",
+  "version": "1.0.0",
+  "description": "Este imundo agora toma conta dos seus agents.",
+  "author": {
+    "name": "oalexluthor",
+    "github": "oalexluthor"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "pt-BR",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/voce_nao_pensa.ogg", "label": "Você não Pensa!" },
+        { "file": "sounds/voce_e_crianca.ogg", "label": "Você é criança!" },
+        { "file": "sounds/o_bagulho_comecou.ogg", "label": "O bagulho começou!" },
+        { "file": "sounds/agora_sou_eu_e_voce.ogg", "label": "Agora sou eu e você!" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/eu_sou_foda.ogg", "label": "Eu sou foda!" },
+        { "file": "sounds/isso_amegan.ogg", "label": "Isso Ameeeegan!" },
+        { "file": "sounds/o_esquema_e_agredir.ogg", "label": "O Esquema é agredir!" },
+        { "file": "sounds/pega_essa_brincadeira.ogg", "label": "Pega essa brincadeira!" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/eita_desgraca.ogg", "label": "Eita disgraça!" },
+        { "file": "sounds/nao_tem_como.ogg", "label": "Não tem como!s" },
+        { "file": "sounds/parece_que_eu_sou_burro.ogg", "label": "Parece que eu sou burro!" },
+        { "file": "sounds/to_levando_lapada.ogg", "label": "To levando lapada!" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/eu_nao_tenho_recursos.ogg", "label": "Não tenho recursos" },
+        { "file": "sounds/eu_vou_fazer_o_que.ogg", "label": "Eu vou fazer o que?" },
+        { "file": "sounds/levanta_bahiano.ogg", "label": "Levanta! Bahiano!" },
+        { "file": "sounds/usa_teu_poder.ogg", "label": "Usa teu poder..." }
+      ]
+    }
+  }
+}
